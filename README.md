@@ -27,6 +27,10 @@ or complete default-entrypoint demonstration is claimed.
 Read the [responsible-development article](docs/articles/apollo-2-responsible-development.md)
 for the security rationale, public US guidance mapping and evidence limits.
 
+[Verified autonomy](docs/14-verified-autonomy.md) walks through safe recovery,
+stalled reviews, shared handoffs, owner decisions and intervention counts. The
+optional v2.1.0 examples use synthetic records under the Apollo 2.0 standard.
+
 ## Reproduce local conformance
 
 Requires Python 3.10+; no package installation or provider credentials:
@@ -34,6 +38,7 @@ Requires Python 3.10+; no package installation or provider credentials:
 ```sh
 python3 -m unittest discover -s examples/fleet -p 'test_*.py' -v
 python3 examples/fleet/validate.py --help
+python3 examples/fleet/autonomy.py
 ```
 
 [The portable reference](examples/fleet/README.md) tests two conspicuously
@@ -88,6 +93,7 @@ A source verdict alone cannot establish a live lifecycle's completion.
 | [11 — Testing and code health](docs/11-testing-and-code-health.md) | Why coverage alone is a bad risk signal, the CRAP metric, the ratchet rules that keep a quality gate alive, why authorization tests pass for the wrong reason, the test pyramid as a decision rule, TDD as the default |
 | [12 — Apollo 2.0 standard](docs/12-apollo-2-standard.md) | Normative controls, acceptance evidence, failure actions and integration limits |
 | [13 — Operational case](docs/13-operational-case.md) | Reproducible public method, accepted private maintenance, interruption findings and explicitly pending lifecycle effects |
+| [14 — Verified autonomy](docs/14-verified-autonomy.md) | Informative walkthrough of five supervision and accountability checks with synthetic evidence |
 
 ## Reference and historical examples
 
