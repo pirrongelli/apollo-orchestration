@@ -1,6 +1,15 @@
 # Changelog
 
-## 2.0.0
+## v2.1.0 — 2026-12-29 — Verified autonomy examples
+
+- Add an [informative guide](docs/14-verified-autonomy.md) and a runnable
+  walkthrough for interrupted work, stalled reviews and fresh shared handoffs.
+- Show how to route owner decisions and count necessary, avoidable and
+  unclassified questions separately from initial approval.
+- Exercise the examples with synthetic evidence and failure cases. The
+  Apollo 2.0 standard and existing validator contract remain unchanged.
+
+## v2.0.0
 
 - Specify project-independent responsible AI development controls with evidence
   and failure actions, finite execution, independent exact-head/base review,
