@@ -9,6 +9,22 @@
 - Exercise the examples with synthetic evidence and failure cases. The
   Apollo 2.0 standard and existing validator contract remain unchanged.
 
+## v2.0.1
+
+Documentation and CI only; no change to the specified controls or the
+reference package.
+
+- Add chapter 13, the operational case: accepted maintenance delivered to a
+  private integration's development branch, with its evidence limits stated
+  (no completed autonomous lifecycle is claimed).
+- Restore the complete responsible-development article
+  (`docs/articles/apollo-2-responsible-development.md`) and link it from the
+  README.
+- Lessons learned: a parallel-agent test leak and an escape that could not be
+  closed (`docs/08-lessons-learned.md`, with related notes in the agents and
+  hooks chapters).
+- Conformance workflow: one fixed `NODE_OPTIONS` value on every Node major.
+
 ## v2.0.0
 
 - Specify project-independent responsible AI development controls with evidence
