@@ -20,6 +20,22 @@ their claimed work. Their timestamps represent a historical completed window;
 the parser can inspect historical evidence but cannot authorize a new launch
 after its cutoff. Test success means local predicates behaved as specified.
 
+## Optional verified autonomy examples
+
+Run the [synthetic walkthrough](autonomy.py) and its focused tests from the
+repository root. The discovery command above includes these tests automatically.
+
+```sh
+python3 examples/fleet/autonomy.py
+python3 -m unittest discover -s examples/fleet -p 'test_autonomy.py' -v
+```
+
+[Chapter 14](../../docs/14-verified-autonomy.md) explains the inputs, expected
+output and failure cases. The v2.1.0 examples cover retry candidates, stalled
+review slots, published notes, decision routing and intervention counts.
+These in-memory checks have no authority to launch work or confirm delivery.
+The validator inputs, exit codes and coverage table below remain unchanged.
+
 ## Inputs and trust
 
 `project.json` is protected project policy: schema version 1, project ID,
