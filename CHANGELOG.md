@@ -9,7 +9,7 @@
 - Exercise the examples with synthetic evidence and failure cases. The
   Apollo 2.0 standard and existing validator contract remain unchanged.
 
-## 2.0.0
+## v2.0.0
 
 - Specify project-independent responsible AI development controls with evidence
   and failure actions, finite execution, independent exact-head/base review,
